@@ -1,0 +1,223 @@
+* {
+   margin: 0px;
+   padding: 0 px;
+   box-sizing: border-box;
+}
+
+body {
+   font-family: Arial, Helvetica, sans-serif;
+   background-image: url(https://images.unsplash.com/photo-1751175092226-8e69d27ac1c7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxOHx8fGVufDB8fHx8fA%3D%3D);
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+img {
+   width: 100px;
+   max-width: 400px;
+   object-fit: cover;
+   vertical-align: middle;
+
+}
+.pro {
+   padding: 0 15px;
+   display: flex;
+   align-items: center;
+   justify-content: space-around;
+   gap: 5rem;
+   margin-top: 10px;
+}
+
+#che, #icon, #theme {
+   width: 30px;
+   height: 30px;
+}
+#che {
+   cursor: pointer;
+   opacity: 0;
+}
+#icon {
+   z-index: 1;
+   background-image: url(bedtime_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png);
+   background-size: 80%;
+   background-repeat: no-repeat;
+   background-position: center;
+}
+
+
+nav {
+   width: 100%;
+   height: 75px;
+   color: white;
+   display: flex;
+   justify-content: space-between ;
+   align-items: center;
+   padding: 10px 40px;
+   position: fixed;
+   top: 0;
+   z-index: 1;
+}
+.navbar{
+   width: 65%;
+   display: flex;
+   justify-content: right;
+   list-style: none;
+}
+.navbar ul {
+   list-style: none;
+   display: flex;
+}
+.navbar li {
+   margin-left: 30px;
+}
+.navbar li a {
+   text-decoration: none;
+   color: white;
+   font-size: 19px;
+   transition: 0.3s ease;
+}
+.navbar li a:hover {
+ background-color:darkblue;
+ border-radius: 4px;
+}
+
+.section {
+   display:flex;
+   align-items: center;
+   margin-right: 0;
+}
+.logo {
+   color: white;
+   font-size: 20px;
+   font-weight: bold;
+}
+.info {
+   margin-left: 8%;
+   margin-top: 7%;
+}
+.info h3{
+   font-size: 20px;
+   letter-spacing: 1px;
+   line-height: 20px;
+}
+.info span {
+   color: darkblue;
+}
+
+.choaba li {
+   margin: 15px;
+   color: black;
+   letter-spacing: 1px;
+}
+.girl {
+   color: #f1f1f1;
+   font-size: 20px;
+   font-weight: bold;
+   margin-left: 30px;
+}
+.tomba {
+    margin-left: 30px;
+    color: darkblue;
+}
+table {
+   border-collapse: collapse;
+   width: 80%;
+}
+th , td {
+   border: 1px solid #555;
+   padding: 8px 16px;
+   text-align: center;
+}
+th {
+   background-color: gainsboro;
+}
+.tombi {
+   margin-left: 30px;
+   align-items: center;
+   color: darkblue;
+}
+.gallery {
+   margin-left: 30px;
+   align-items: center;
+   color: darkblue;
+}
+img {
+   width: 250px;
+   height: 150px;
+   object-fit: cover;
+   object-position: bottom;
+   padding: 5px;
+   border-radius: 10px;
+}
+.image {
+   display: flex;
+   max-width: 1200px;
+   width: 100%;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 7px;
+   
+
+}
+ .image img:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+  opacity: 0.5;
+ }
+ form {
+   width: 300px;
+ }
+ label {
+   display: block;
+   margin-top: 10px;
+   
+ }
+ input textarea {
+   width: 100%;
+   padding: 8px;
+   margin-top: 5px;
+   margin-left: 30px;
+ }
+ button {
+   margin-top: 20px;
+   padding: 4px;
+   background-color: darkblue;
+   color: white;
+   border: none;
+   border-radius: 4px;
+ }
+ .contact {
+   color: #f1f1f1;
+   font-size:20px ;
+   margin-left: 30px;
+   font-weight: bold;
+ }
+ .audio {
+   color: darkblue;
+   margin-left: 30px;
+   font-weight: bold;
+ }
+ .maps {
+   color: darkblue;
+   margin-left: 30px;
+   font-weight: bold;
+   width: 80%;
+ }
+ * {
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+ }
+ .maps iframe {
+   width: 100%;
+ }
+ .icon-box {
+   margin-left: 100px;
+   padding: 10px;
+ }
+ #che:che ~ #icon {
+   background-image: url(settings_24dp_1F1F1F_FILL0_wght400_GRAD0_opsz24.png);
+ }
+ #che:che ~ #theme #color {
+   background-color: #000;
+   width: calc(100vmax * 3);
+   height: calc(100vmax * 3);
+ }
